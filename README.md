@@ -1,6 +1,6 @@
 # NoteNest
 
-A minimal note-taking web app with login, signup, and password strength indication and validation run on <u><b>zxcvbn</b></u> alogorithm
+A minimal note-taking web app with login, signup, and password strength indication and validation run on <u><b>zxcvbn</b></u> library
  
  ***
   <b> This is the screen shot i take to show how password is checked during signup </b>
